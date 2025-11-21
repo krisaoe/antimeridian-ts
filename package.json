@@ -1,0 +1,32 @@
+{
+  "name": "antimeridian-ts",
+  "version": "0.1.0",
+  "description": "Fix GeoJSON geometries that cross the antimeridian",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "geojson",
+    "antimeridian",
+    "dateline",
+    "geometry",
+    "polygon",
+    "splitting"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@turf/turf": "^7.3.0",
+    "geojson": "^0.5.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
