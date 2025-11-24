@@ -1,7 +1,7 @@
 {
   "name": "antimeridian-ts",
-  "version": "0.1.1",
-  "description": "Fix GeoJSON geometries that cross the antimeridian",
+  "version": "0.1.2",
+  "description": "Fix GeoJSON geometries that cross the 180th meridian (the antimeridian/the dateline) by splitting them into valid Multi-Geometries.",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/cjs/index.d.ts",
@@ -30,14 +30,20 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
-    "geojson",
+    "gis",
+    "geospatial",
+    "mapping",
+    "coordinates",
     "antimeridian",
     "dateline",
+    "geojson",
     "geometry",
     "polygon",
-    "splitting"
+    "multipolygon",
+    "splitting",
+    "typescript"
   ],
-  "author": "",
+  "author": "Kris Powell <krisopowell@gmail.com>",
   "license": "Apache-2.0",
   "dependencies": {
     "@turf/turf": "^7.3.0",
